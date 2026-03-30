@@ -8,6 +8,10 @@ An experimental and educational Ping-Pong server demonstrating MCP (Model Contex
 - 🔄 MCP integration for command handling
 - 🔐 Thread-safe session management
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kimtth-mcp-remote-call-ping-pong).
+
 ## Quick Start
 
 ### Installation
